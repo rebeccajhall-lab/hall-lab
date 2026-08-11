@@ -70,5 +70,3 @@ If you are interested in joining on a fellowship, please get in touch. I am alwa
 
 [Email Rebecca](mailto:rebecca.hall-1@manchester.ac.uk)
 
-**Lab Website**: [hall-lab.github.io](https://hall-lab.github.io)  
-**GitHub**: [rebeccajhall-lab](https://github.com/rebeccajhall-lab)
