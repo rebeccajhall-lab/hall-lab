@@ -8,8 +8,14 @@ I am interested in microbial evolution, with a special focus on metabolism, symb
 
 ---
 
-## Current Projects
-- *Metabolic drivers of the evolution of symbiosis (Royal Society URF)*
+## Current projects
+Metabolic drivers of the evolution of symbiosis (Royal Society URF)
+
+---
+
+## Open positions
+Uncovering plasmid-driven metabolic vulnerabilities to tackle multidrug resistant pathogens (MRC NW-DMS, co-supervised by Jamie Hall (Liverpool) and Mike Brockhurst (Manchester)
+*To apply, visit [FindaPhD](https://www.findaphd.com/phds/project/mrc-nw-dms-uncovering-plasmid-driven-metabolic-vulnerabilities-to-tackle-multidrug-resistant-pathogens/?p201328)*
 
 ---
 
