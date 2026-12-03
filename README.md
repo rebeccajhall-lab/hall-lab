@@ -13,12 +13,6 @@ Metabolic drivers of the evolution of symbiosis (Royal Society URF)
 
 ---
 
-## Open positions
-Uncovering plasmid-driven metabolic vulnerabilities to tackle multidrug resistant pathogens (MRC NW-DMS, co-supervised by Jamie Hall (Liverpool) and Mike Brockhurst (Manchester)
-*To apply, visit [FindaPhD](https://www.findaphd.com/phds/project/mrc-nw-dms-uncovering-plasmid-driven-metabolic-vulnerabilities-to-tackle-multidrug-resistant-pathogens/?p201328)*
-
----
-
 ## About Rebecca 
 Rebecca completed her PhD at the University of York with Professor Jamie Wood and Professor Gavin Thomas, where she used metabolic modelling and experimental microbiology techniques to unpick the metabolic interactions within the microbiome of the tsetse. She then undertook a short bioinformatic postdoctoral position with Professor James McInerney at the University of Nottingham on gene relationships in prokaryote pangenomes, before moving to the group of Professor Alan McNally at the University of Birmingham for her second postdoc. There, Rebecca worked on a variety of projects in microbial evolutionary genomics, including on how bacteria respond transcriptionally to the acquisition of multidrug resistance plasmids, and on the role of potentiating mutations in the evolution of antimicrobial resistance. Rebecca was then awarded a Royal Society University Research Fellowship for which she moved to the University of Manchester to join the MERMan research cluster, working with collaborators Professor Michael Brockhurst and Professor Duncan Cameron. 
 
