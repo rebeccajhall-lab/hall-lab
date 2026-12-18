@@ -43,7 +43,7 @@ Please note that given childcare and other responsibilities, I may reply outside
 
 **What will be expected of you**
 1. You will treat others in the group and wider community with respect. ‘Jokes’ or ‘banter’ about race, ethnicity, sexual orientation, gender, or other personal characteristics will not be tolerated in any form.
-2. Attendance at lab meetings is mandatory unless you are sick, on annual leave, are observing a religious or cultural festival, or for another approved reason. Please let me know in advance that you won’t be attending so that we can plan for your absence.
+2. Attendance at lab meetings is mandatory unless you are sick, on annual leave, are observing a religious or cultural festival, or for another approved reason. Please let me know in advance that you won’t be attending so that we can plan for your absence. You will also be expected to attend internal MERMan and Ecology & Evolution seminars in person to support your peers and learn from those around you. 
 3. Anything that you need feedback on will be submitted in a timely manner.
 4. You will support the development of other group members by giving constructive thoughts, suggestions, and feedback at lab meetings, and by providing training where appropriate.
 
@@ -58,7 +58,7 @@ Please note that given childcare and other responsibilities, I may reply outside
 
 ## Join Us
 
-Current PhD vacancies: Please get in touch to discuss potential PhD projects in endosymbiont evolution (flexible start).
+Current PhD vacancies: CODE-M DTP project 'Harnessing carbon export from symbiotic Micractinium for sustainable biomanufacturing', co-supervised by Jon Pittman and Duncan Cameron. For more details and how to reply, visit [FindaPhD.](https://www.findaphd.com/phds/project/code-m-harnessing-carbon-export-from-symbiotic-micractinium-for-sustainable-biomanufacturing/?p204472). Deadline Friday 5th February 2027, UK students only. 
 
 Current PDRA vacancies: Please get in touch to discuss a PDRA project in endosymbiont evolution (2027 start). 
 
